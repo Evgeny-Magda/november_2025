@@ -30,4 +30,3 @@ def get_date(date: str) -> Optional[str]:
     if "".join(date_list).isdigit():
         return ".".join(date_list[::-1])
     return None
-
