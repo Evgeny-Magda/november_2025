@@ -20,3 +20,14 @@ def mask_account_card(account_card: str) -> Optional[str]:
         masked_number = get_mask_account(number)
         return f"{info} {masked_number}"
     return None
+
+
+def get_date(date: str) -> Optional[str]:
+    """Функция принимает строку с датой в формате '2024-03-11T02:26:18.671407'
+    и возвращает отформатированную строку с датой в формате 'ДД.ММ.ГГГГ'"""
+    year_month_day = date[:10]
+    date_list = year_month_day.split("-")
+    if "".join(date_list).isdigit():
+        return ".".join(date_list[::-1])
+    return None
+
